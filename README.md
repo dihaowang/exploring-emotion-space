@@ -1,5 +1,16 @@
 # Exploring emotion space
 
+What can a word, a rating or a brain signal tell us about an emotional experience?
+
+| Part | Start here |
+| --- | --- |
+| I · Affective language | [Five notebooks on word ratings and embeddings](#follow-the-analysis) |
+| II · Beyond emotion labels | [Six notebooks on physiology, neural representations and individual dynamics](beyond-emotion-labels/README.md) |
+
+For a short computational example, try [two different ways to produce the same average ERP](beyond-emotion-labels/notebooks/02_identical_erps.ipynb). Each part has its own environment and reproduction instructions.
+
+## Part I · Affective language
+
 *Anger* and *fear* are close on a map of valence and arousal. In the Warriner ratings, the two words differ by 0.43 points in pleasantness and 0.21 in activation on nine-point scales. The difference in dominance, or perceived control, is 1.82 points.
 
 I wanted to know how much that third rating changes which words count as similar. I then asked whether patterns of language use help predict ratings of anger, disgust and other emotions once those three dimensions are known.

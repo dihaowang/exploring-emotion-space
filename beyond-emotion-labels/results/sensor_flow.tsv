@@ -1,0 +1,4 @@
+sensor_rows	duplicates	ema_all	both_reports	days0_13	window	aligned	both_weeks	n	past	future
+596471	0	2019	1599	1569	near	1025	32	23	446	445
+596471	0	2019	1599	1569	far	973	30	23	435	421
+596471	0	2019	1599	1569	both	905	29	22	395	393

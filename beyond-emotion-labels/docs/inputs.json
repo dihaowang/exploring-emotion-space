@@ -1,0 +1,214 @@
+{
+  "Deming_etal_data_osf.csv": {
+    "sha256": "e510ca23ab70c9f773eadfe3fcbeb975cc297af3dfdc1a69c964f4682fdab5b2",
+    "url": "https://osf.io/download/4nyqr/"
+  },
+  "nRSM_AMY_CE_1-44_1_0_500-50.mat": {
+    "sha256": "08d937be2291d245330cfce0e60ab0d7e67c17c44ad7201c0a294f51afde51ed",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/682dd4ae0d0d1958748f40ff"
+  },
+  "nRSM_HPC_CE_1-44_1_0_500-50.mat": {
+    "sha256": "61847ee79add01177edcfb527c2b4b9a67c6910b672a908c963f76a03f0fc05b",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/682dd4bbc81fd46432b06e91"
+  },
+  "nRSM_OFC_CE_1-44_1_0_500-50.mat": {
+    "sha256": "b56707eced303650b99d8bed95d2037778dbdaf61a298011cbb8da35a34090fd",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/682dd4c80d0d1958748f4102"
+  },
+  "nRSM_PFC_CE_1-44_1_0_500-50.mat": {
+    "sha256": "c4b347125199d0fb180a26c45c0667a60416c598e3f15c30c979311125f58475",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/682dd4d5f77ad5f4518f41f2"
+  },
+  "nRSM_TMP_CE_1-44_1_0_500-50.mat": {
+    "sha256": "d102cd61335ba22bc54cc804ea441439f80adc5f233aa4d83d3df8d933fe00c8",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/682dd4e29b235c4e98b06f96"
+  },
+  "trlCTX_AMY_CE_1-44_1_0_500-50.mat": {
+    "sha256": "d79c626b3d216bc72fda00b58d4af6f68caccea2459da99ad34a04a1a6d0f2cd",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/68356fa00705672f9dab80db"
+  },
+  "trlCTX_HPC_CE_1-44_1_0_500-50.mat": {
+    "sha256": "eb0511da62045caa201b1d870d2c2f3cbac25cec00c80b213f3f008a6cabf970",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/68356fa642cf759fed5394bc"
+  },
+  "trlCTX_OFC_CE_1-44_1_0_500-50.mat": {
+    "sha256": "54c46653502e511bac142c5bcb284eb0e3a016f3c9117e5a46297e78e00c45a2",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/68356fa9459bf12d06d6a3e2"
+  },
+  "trlCTX_PFC_CE_1-44_1_0_500-50.mat": {
+    "sha256": "4424c33000a7822e93e199218973e0484a832a0aee9baae33abf304aa717336f",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/68356fb2f27b7610b885b326"
+  },
+  "trlCTX_TMP_CE_1-44_1_0_500-50.mat": {
+    "sha256": "221a68cfb982c4a67eb41482ba872c9bc3e38b98157fa43f291862e8d01a6d1c",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/68356fb77d82cc6a9bab8199"
+  },
+  "trlSTA_AMY_CE_1-44_1_0_500-50.mat": {
+    "sha256": "14507d1617597ee0c8c162d3f21a2e23646403b08dd603d9eb39cc3d003eb0c1",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/68356fbf459bf12d06d6a3e9"
+  },
+  "trlSTA_HPC_CE_1-44_1_0_500-50.mat": {
+    "sha256": "d66de5a9536f22b1bd2f1eadac719d6f32b70c1ba8f63d55303c74ad20713552",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/68356fcd2c9b6e3be2d6a312"
+  },
+  "trlSTA_OFC_CE_1-44_1_0_500-50.mat": {
+    "sha256": "16cc085b4044bfc3fb36918d1e6dcd9747043c5bbb1893dd909f0899da970b63",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/68356fe206883380d385b25f"
+  },
+  "trlSTA_PFC_CE_1-44_1_0_500-50.mat": {
+    "sha256": "122b6156ac748b806abcda0752c607314df3ab810809da4ebf9ff172af1b65fb",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/68356ff242cf759fed5394d0"
+  },
+  "trlSTA_TMP_CE_1-44_1_0_500-50.mat": {
+    "sha256": "bf6c4c2787d847447b9f14a60f0001217a29a9e6127cebb7a50fb29f2ca3b2ed",
+    "url": "https://files.osf.io/v1/resources/xfprt/providers/osfstorage/68356ffef27b7610b885b335"
+  },
+  "p01resman.csv": {
+    "sha256": "7a23b651ce7ec0a5e60c07ed4db4ce12bc575d2dbd54ec685b1e7cc3a6973341",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p01resman.csv"
+  },
+  "p02resman.csv": {
+    "sha256": "4e44dfdf1c33edf4af4df688763230bec13f7a6df4da794dd73914d3b2e68daf",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p02resman.csv"
+  },
+  "p03resman.csv": {
+    "sha256": "e89104750de4dc2d5a18e49c2e08dd39d10f1a2f2ffc9427fbd394c1eda351a5",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p03resman.csv"
+  },
+  "p04resman.csv": {
+    "sha256": "ce6beaaa339d3d1fed0b2ff2cec8cfa751a16b3197a4adbfe1a25ce3fb30379b",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p04resman.csv"
+  },
+  "p05resman.csv": {
+    "sha256": "3930d40906bba62b5f4e1c9389b1c2d8434054e6d17ee2d967389f2b919c83ef",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p05resman.csv"
+  },
+  "p06resman.csv": {
+    "sha256": "7fa348838c18edf911785a98a5993d008ab9703755cb8f7d9a94a258280d728a",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p06resman.csv"
+  },
+  "p07resman.csv": {
+    "sha256": "6d72aeccd7c35b1616426c2ccf62e5c3a0fa24ef9b4802f3904bb76a01a7262f",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p07resman.csv"
+  },
+  "p08resman.csv": {
+    "sha256": "de7581fb2aabd230e8b2b9447c20afaf9238b5648abb7fbd4b982c5319a69025",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p08resman.csv"
+  },
+  "p09resman.csv": {
+    "sha256": "649153eabf3164836ee09a811893d54d7a63eab3dcae632af2db5557f3eb4bf8",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p09resman.csv"
+  },
+  "p10resman.csv": {
+    "sha256": "2f177ad7182b535b1457cd91994770836bce7099252715b9ab2d93859325877d",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p10resman.csv"
+  },
+  "p11resman.csv": {
+    "sha256": "47d271b1fbfe0661c7dbcedf0c9ef72d8d586c011003e30a01d0d47c70e01439",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p11resman.csv"
+  },
+  "p12resman.csv": {
+    "sha256": "964c92ffa2db5a28b4a87d01ba431789b035c364aa250b704ffd8837a780c668",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p12resman.csv"
+  },
+  "p13resman.csv": {
+    "sha256": "cc2d89dbda10910c45f62eb269fd2f31f05928045cbf5cd6120925e023f385c3",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p13resman.csv"
+  },
+  "p15resman.csv": {
+    "sha256": "24fa5877ea072ff7e51fadea15f3d852d707720e17c6922d8e6c2a36f0dfea32",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p15resman.csv"
+  },
+  "p16resman.csv": {
+    "sha256": "d11cb48ee54c4a7c9ce90ac4b8ed6cc54b56e69ea25cf2c68811abf8286c3abc",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p16resman.csv"
+  },
+  "p17resman.csv": {
+    "sha256": "85c99b67ac35dd92b8006819d25a5b5fe5718c5f56fc387a593584259eac47b7",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p17resman.csv"
+  },
+  "p18resman.csv": {
+    "sha256": "1c57f4d685b873e689dbd1c48bbde83f49ae8b326be1503255bfdff36cf67413",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p18resman.csv"
+  },
+  "p19resman.csv": {
+    "sha256": "aa4a971909f96102a342f917c1fa7649a278527dd365fa8e174a9347ccc2156f",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p19resman.csv"
+  },
+  "p20resman.csv": {
+    "sha256": "15abfd526be6eb7c0ae82498173c6be2c9bb209f5346abbacc866e13540b67f3",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p20resman.csv"
+  },
+  "p21resman.csv": {
+    "sha256": "2b19e9f7230c14bf8aa28ee0661b8ed3caf8326efd5dfdf401ea110f64246b15",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p21resman.csv"
+  },
+  "p22resman.csv": {
+    "sha256": "a415ca46ee108ecb116330d0a363adad076ee948af10706c95b49c8812372f16",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p22resman.csv"
+  },
+  "p24resman.csv": {
+    "sha256": "94b387c76a18633e34aa54a0d012e656fb642324aa1dc022f46095c4c94ceb46",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p24resman.csv"
+  },
+  "p25resman.csv": {
+    "sha256": "e53b786d6936768751994a62ce668b4350cf9e5b3de078248b3e6ede406e135c",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p25resman.csv"
+  },
+  "p26resman.csv": {
+    "sha256": "c8efab064aa1404830dc1fc17129b219913a3b30e9c55eccabe2a4df55744535",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p26resman.csv"
+  },
+  "p27resman.csv": {
+    "sha256": "7af32584e559882a1ccc89de422cf7da7467496acc65d13bf0ff9155b0045297",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p27resman.csv"
+  },
+  "p28resman.csv": {
+    "sha256": "d6ce28e58103edd2dfb8cb7ca205fc2e3058337a829f68341646a0e6c4d12fdf",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p28resman.csv"
+  },
+  "p29resman.csv": {
+    "sha256": "fe994b09f60ede882dbd5ce1b2425b3b65c61205c0184013302f6c735f97f960",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p29resman.csv"
+  },
+  "p30resman.csv": {
+    "sha256": "fd7634475a18967aee51ffee8424100e076cf2f4e653f4a012d1d4f7dbde8eef",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p30resman.csv"
+  },
+  "p31resman.csv": {
+    "sha256": "62267e503481f71d0dec4c65a6ec698fb83f605615c6d398c007b54797ff113e",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p31resman.csv"
+  },
+  "p32resman.csv": {
+    "sha256": "c01f6bfcd252a77a46c0fbc7cfd9effaa15c70f5ea8d1a912e17006c0d7ecf3a",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p32resman.csv"
+  },
+  "p33resman.csv": {
+    "sha256": "5a4b0ee395292f6e353e46014d77b3365fcc6863a688d641357b4e6be207eb2c",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p33resman.csv"
+  },
+  "p34resman.csv": {
+    "sha256": "2a38bda6327797a63227809831c52d64c60410b72dc5a6416669a5a9e4e16e36",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p34resman.csv"
+  },
+  "p35resman.csv": {
+    "sha256": "720f8ffb82b98b3c5934ebf9f35e535ef5586375b8c4c999f9ccac0f7c7f9fcf",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p35resman.csv"
+  },
+  "p36resman.csv": {
+    "sha256": "001e45b0fbc41545259d3c3c8ce3df35e2f6a92d76ef1c81d5edd612512d776e",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p36resman.csv"
+  },
+  "p37resman.csv": {
+    "sha256": "2416ae2bbe5197c0ed467e3568609ecaeecbbbdeca387a69ba251968b01bc411",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/MATB-II/p37resman.csv"
+  },
+  "0062_neubauer_ts.tsv": {
+    "sha256": "e5aaf4ab6e07f935c2115d0fb278b9c88e1557040d2c4b0f2569c99087325dbe",
+    "url": "https://zenodo.org/api/records/25482381/files/0062_neubauer_ts.tsv/content"
+  },
+  "Curated.zip": {
+    "sha256": "023aa3f83c58a3152d651fe533ea8b84fbb116029945beccbceb3ad78aeeeea1",
+    "url": "https://data.4tu.nl/file/20eb4306-590f-46aa-8884-7769390c8034/3214f501-96d2-48ef-a509-09b0ac6b35a9"
+  }
+}

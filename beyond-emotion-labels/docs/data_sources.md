@@ -1,0 +1,15 @@
+# Data sources and permissions
+
+Only summaries, simulations and analysis code are included. Follow the terms shown by each provider when obtaining the data. The [manifest](inputs.json) lists the expected local names, public source URLs and SHA-256 digests. Save downloads under those names in a single directory without subfolders. The analysis does not require access credentials, private participant recordings or original stimulus images. Source hosts can change their download policies.
+
+| Chapter | Source and attribution | Files used |
+| --- | --- | --- |
+| 01 | Deming et al., [study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13758956/) and [OSF event table](https://osf.io/hgzvf/files/4nyqr) | One CSV. The first free-response word and two ratings are linked to six event-level cardiovascular changes. |
+| 03 | Pacheco-Estefan et al., [Representational dynamics during extinction of fear memories in the human brain](https://doi.org/10.1038/s41562-025-02268-5), [correction](https://doi.org/10.1038/s41562-025-02305-3), [OSF](https://osf.io/xfprt/), [authors' analysis](https://github.com/dpachec/extinction) | 15 MATLAB files. For each of AMY, HPC, PFC, OFC and TMP, obtain the nRSM matrix and the trlSTA and trlCTX references. These are published derivatives. |
+| 04 | Roy & Nuamah, [Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction v1.0.0](https://doi.org/10.13026/x3vc-p627), [PhysioNet](https://physionet.org/content/neuro-stress-resilience-hci/1.0.0/), RRID SCR_007345, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See also [Goldberger et al.](https://doi.org/10.1161/01.CIR.101.23.e215) | 35 RESMAN task logs in MATB-II. Only these logs enter the model. The two exclusions from earlier timing checks are fixed in the script. File digests come from the provider's checksum list. |
+| 04 | Braem, van Kraaij, Que, Goris, Wopereis, Hermens, Veltink & Yavuz, [LifestylePASS v2](https://doi.org/10.4121/20eb4306-590f-46aa-8884-7769390c8034.v2), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | One Curated.zip, left compressed. Changes include window selection, alignment to reports, weekly splits and ridge regression. |
+| 05 | Neubauer & Schmiedek, [original study](https://doi.org/10.1007/s11618-023-01182-8), [STECCO](https://osf.io/bhq3p/), via [openESM 0062](https://openesmdata.org/datasets/0062_neubauer/) and its [archived release](https://doi.org/10.5281/zenodo.25482381), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | One harmonized time-series TSV. Selected four items, applied completeness rules and calculated new cross-period summaries. |
+
+Chapters 02 and 06 use pseudorandom numbers and analytical probabilities. No human recordings enter either simulation. No dataset license is extended to other sources by this repository.
+
+The hashes identify the bytes analyzed. If a file differs, check version, file name, archive packaging and line endings before comparing results. For OSF resources use the project landing page if a direct link changes. Raw participant files should stay out of version control.
