@@ -1,6 +1,8 @@
 """Sanity checks that need no participant files."""
 
 import unittest
+from importlib.machinery import PathFinder
+from pathlib import Path
 
 import numpy as np
 
@@ -9,6 +11,16 @@ from src.plots import table
 
 
 class TestAnalysis(unittest.TestCase):
+    def test_notebook_import_path(self):
+        # A kernel can include both project roots. Part I also has a src package.
+        root = Path(__file__).resolve().parents[1]
+        spec = PathFinder.find_spec("src", [str(root), str(root.parent)])
+        self.assertIsNotNone(spec)
+        self.assertEqual(spec.origin, str(root / "src" / "__init__.py"))
+        for module in ("src.erp", "src.waves"):
+            found = PathFinder.find_spec(module, spec.submodule_search_locations)
+            self.assertIsNotNone(found, module)
+
     def test_waveform_identity(self):
         t, a = erp.expected(3, 1)
         np.testing.assert_allclose(a, erp.expected(5, 0.6)[1])
