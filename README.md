@@ -135,4 +135,4 @@ The word models predict group averages for held-out words. The daily-life studie
 
 [Part I design and evaluation](SOURCES.md#design-notes) · [Part II assumptions and limitations](beyond-emotion-labels/docs/limitations.md) · [Back to overview](#exploring-emotion-space)
 
-OpenAI Codex assisted with analysis design, code, testing, figures and writing.
+OpenAI Codex assisted with code and figures.

@@ -13,4 +13,4 @@ These are exploratory secondary analyses. They were selected from a larger resea
 
 The public release contains no personal ratings, raw recordings or person-level features. It excludes the access-controlled REFED pilot. Tables can be inspected without downloading inputs. Numerical checks use relative tolerance 1e-6 and absolute tolerance 1e-8. Different numerical libraries may change borderline discrete simulation decisions. A hash match confirms file identity and cannot authenticate the original collection process.
 
-The notebooks illustrate calculations with saved tables. The Python modules implement the full analyses. The live ERP cell is optional, with no widget state bundled. OpenAI Codex assisted in developing and checking the analyses, writing code and preparing the text. Automated checks cannot replace independent scientific review.
+The notebooks illustrate calculations with saved tables. The Python modules implement the full analyses. The live ERP cell is optional, with no widget state bundled. OpenAI Codex assisted with code and figures. Automated checks cannot replace independent scientific review.

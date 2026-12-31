@@ -50,4 +50,4 @@ python run.py --data /path/to/inputs
 
 [Methods](docs/methods.md) · [Limits and provenance](docs/limitations.md) · [File manifest](docs/inputs.json)
 
-Exploratory secondary analyses and simulations. OpenAI Codex assisted with analysis design, code, testing, figures and writing.
+Exploratory secondary analyses and simulations. OpenAI Codex assisted with code and figures.
